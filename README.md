@@ -8,7 +8,9 @@ What's considered "best practices" regarding the cutting edge of agent-driven de
 
 ## Origin of LAD
 
-Millrace began in November as a basic AI coding workflow that Tim called [LAD](https://github.com/tim-osterhus/lad-framework). After several weeks, with the release of GPT-5.2 and the step-change increase in model capabilities, it then evolved into Orchestrative LAD, or OLAD. [OLAD](https://github.com/tim-osterhus/olad-framework) used a single Orchestrator agent to automate the LAD workflow via delegation using `exec` style commands. 
+Millrace began in November as a basic AI coding workflow that Tim called [LAD](https://github.com/tim-osterhus/lad-framework). The public archive dates matter here: `lad-framework` was first created on January 2, and `olad-framework` followed on January 24. Those repos establish dated evidence for the LAD/OLAD lineage before this narrative repo was created in June.
+
+After several weeks, with the release of GPT-5.2 and the step-change increase in model capabilities, LAD evolved into Orchestrative LAD, or OLAD. [OLAD](https://github.com/tim-osterhus/olad-framework) used a single Orchestrator agent to automate the LAD workflow via delegation using `exec` style commands. 
  
 One day, the Orchestrator agent randomly began refusing to orchestrate "until there were no more tasks." It claimed that it did not possess this ability, despite it having run for multiple hours on many occasions prior to this. It suggested instead writing a bash script that could perform the exact same orchestration function, but entirely deterministically. 10 minutes and two iterations later, the first true precursor of Millrace was born.
  
@@ -24,6 +26,7 @@ In March, it was rewritten from scratch in Python. Twice. It ended up turning in
 - [Why prompt frameworks were not enough](docs/03-why-prompt-frameworks-were-not-enough.md)
 - [Loop engineering and Millrace](docs/04-loop-engineering-and-millrace.md)
 - [Current Millrace workflow](docs/05-current-millrace-workflow.md)
+- [Similar frameworks and comparisons](docs/06-similar-frameworks-and-comparisons.md)
 
 The final public versions of the older frameworks live in their own archive repositories:
 
